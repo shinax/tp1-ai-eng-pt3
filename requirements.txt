@@ -1,0 +1,5 @@
+openai
+load_dotenv
+jsonschema
+tinydb
+pytest
