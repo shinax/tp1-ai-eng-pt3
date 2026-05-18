@@ -3,9 +3,9 @@ import json
 from dotenv import load_dotenv
 from jsonschema import ValidationError
 
-from .model import run_query
-from .prompt import load_prompt
-from .storage import save_output
+from src.model import run_query
+from src.prompt import load_prompt
+from src.storage import save_output
 
 
 def main() -> None:
